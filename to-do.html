@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<title>To-Do List</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#001f8f,#5a0080);
+}
+
+/* MAIN CONTAINER */
+
+.container{
+width:90%;
+max-width:1100px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* LEFT BOX */
+
+.todo-box{
+width:380px;
+background:white;
+padding:25px;
+border-radius:12px;
+}
+
+.todo-box h2{
+margin-bottom:20px;
+color:#222;
+}
+
+/* INPUT AREA */
+
+.input-area{
+display:flex;
+margin-bottom:20px;
+}
+
+.input-area input{
+flex:1;
+padding:12px;
+border:none;
+outline:none;
+background:#f1f1f1;
+border-radius:30px;
+}
+
+.input-area button{
+padding:12px 25px;
+border:none;
+background:#ff6b3d;
+color:white;
+border-radius:30px;
+margin-left:10px;
+cursor:pointer;
+}
+
+/* TASK LIST */
+
+ul{
+list-style:none;
+}
+
+ul li{
+padding:12px;
+margin-bottom:15px;
+background:#f7f7f7;
+border-radius:10px;
+}
+
+/* RIGHT CONTENT */
+
+.content{
+color:white;
+}
+
+.content h1{
+font-size:70px;
+line-height:90px;
+}
+
+.orange{
+color:#ff7a59;
+}
+
+.content h3{
+margin-top:20px;
+font-size:38px;
+font-weight:normal;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LEFT SIDE -->
+
+<div class="todo-box">
+
+<h2>To-Do List 📝</h2>
+
+<div class="input-area">
+
+<input type="text" placeholder="Add your task">
+
+<button>ADD</button>
+
+</div>
+
+<ul>
+
+<li>Learn HTML</li>
+
+<li>Practice CSS</li>
+
+<li>Create To-Do Design</li>
+
+</ul>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="content">
+
+<h1>
+Build <br>
+<span class="orange">To-Do</span> List
+</h1>
+
+<h3>With HTML & CSS</h3>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
